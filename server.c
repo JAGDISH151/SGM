@@ -197,7 +197,7 @@ int main(void) {
     int port = env ? atoi(env) : PORT;
     struct sockaddr_in addr = {0};
     addr.sin_family = AF_INET;
-    addr.sin_addr.s_addr = htonl(env ? INADDR_ANY : INADDR_LOOPBACK);
+    addr.sin_addr.s_addr = htonl(env ? INADDR_ANY : INADDR_ANY);
     addr.sin_port = htons((unsigned short)port);
 
     if (server < 0 || bind(server, (struct sockaddr *)&addr, sizeof addr) < 0 ||
