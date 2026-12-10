@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AC Circuit Calculations | Smart Grid Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Smart Grid Management</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="campus.html">Campus</a>
+      <a href="dc.html">DC</a>
+      <a href="ac.html" aria-current="page">AC</a>
+      <a href="transformer.html">Transformer</a>
+      <a href="energy.html">Energy</a>
+      <a href="summary.html">Summary</a>
+    </nav>
+  </header>
+  <main>
+    <header class="hero">
+      <h1>AC Circuit Calculations</h1>
+      <p>RMS, average and phase power.</p>
+    </header>
+    <form id="calc">
+      <label>Calculation <select id="op"></select></label>
+      <div id="fields"></div>
+      <button>Calculate</button>
+    </form>
+    <pre id="output" role="status"></pre>
+  </main>
+  <script>const MODULE = "ac";</script>
+  <script src="calc.js"></script>
+  <script src="code.js" data-source="AC_calculation.c"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Summary | Smart Grid Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Smart Grid Management</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="campus.html">Campus</a>
+      <a href="dc.html">DC</a>
+      <a href="ac.html">AC</a>
+      <a href="transformer.html">Transformer</a>
+      <a href="energy.html">Energy</a>
+      <a href="summary.html" aria-current="page">Summary</a>
+    </nav>
+  </header>
+  <main>
+    <header class="hero">
+      <h1>Summary</h1>
+      <p>Overall analysis of the campus grid and your latest calculations.</p>
+    </header>
+    <section class="card conclusion">
+      <h2>Conclusion</h2>
+      <p id="conclusionText">Loading…</p>
+      <ul id="tips"></ul>
+    </section>
+    <div class="grid" id="stats"></div>
+    <h2 class="section-title">Latest calculations</h2>
+    <div class="grid" id="recent"></div>
+    <p><button id="refresh" type="button">Refresh</button></p>
+  </main>
+  <script src="summary.js"></script>
+</body>
+</html>

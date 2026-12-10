@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transformer Calculator | Smart Grid Management</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="transformer.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Smart Grid Management</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="campus.html">Campus</a>
+      <a href="dc.html">DC</a>
+      <a href="ac.html">AC</a>
+      <a href="transformer.html" aria-current="page">Transformer</a>
+      <a href="energy.html">Energy</a>
+      <a href="summary.html">Summary</a>
+    </nav>
+  </header>
+  <main>
+    <header class="hero">
+      <h1>Transformer Calculator</h1>
+      <p>Enter the readings. The C backend does the calculations.</p>
+    </header>
+    <form id="transformerForm">
+      <label>Primary voltage (V) <input type="number" step="any" min="0" name="v1" required></label>
+      <label>Secondary voltage (V) <input type="number" step="any" min="0" name="v2" required></label>
+      <label>Input power (W) <input type="number" step="any" min="0" name="input" required></label>
+      <label>Output power (W) <input type="number" step="any" min="0" name="output" required></label>
+      <label>Apparent power (VA) <input type="number" step="any" min="0" name="apparent" required></label>
+      <label>Rated power (VA) <input type="number" step="any" min="0" name="rated" required></label>
+      <button>Calculate</button>
+    </form>
+    <p id="result" role="status"></p>
+    <div class="grid">
+      <section class="card"><p>Turns ratio</p><h2 id="ratio">–</h2></section>
+      <section class="card"><p>Efficiency</p><h2 id="efficiency">–</h2></section>
+      <section class="card"><p>Loading</p><h2 id="loading">–</h2></section>
+      <section class="card"><p>Total losses</p><h2 id="losses">–</h2></section>
+    </div>
+  </main>
+  <script src="transformer.js"></script>
+  <script src="code.js" data-source="transformer.c"></script>
+</body>
+</html>
